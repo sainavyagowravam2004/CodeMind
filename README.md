@@ -452,3 +452,35 @@ GitHub: https://github.com/sainavyagowravam2004
 
 If you find this project useful, feel free to explore the repository and its features.
 
+
+
+
+
+\## Application Screenshots
+
+
+
+\### 1. Dashboard
+
+!\[CodeMind Dashboard](docs/screenshots/dashboard.png)
+
+
+
+\### 2. Python Code Analysis
+
+!\[Python Code Analysis](docs/screenshots/python-analysis.png)
+
+
+
+\### 3. GitHub Repository Analysis
+
+!\[GitHub Repository Analysis](docs/screenshots/github-analysis.png)
+
+
+
+\### 4. Interview Preparation
+
+!\[Interview Preparation](docs/screenshots/interview-preparation.png)
+
+
+
